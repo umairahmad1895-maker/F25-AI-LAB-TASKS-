@@ -1,0 +1,15 @@
+Ask your question (or type exit): where is fees office
+Words: ['where', 'is', 'fees', 'office']
+Service: Accounts Office
+Path: Helpdesk -> Admin Block -> Accounts Office
+Reply: Take your fee challan with you.
+Note: This is only a simple guide, not official advice.
+
+Ask your question (or type exit): ok
+Sorry, I did not understand. Please visit the Helpdesk.
+
+Ask your question (or type exit): exist
+Sorry, I did not understand. Please visit the Helpdesk.
+
+Ask your question (or type exit): exit
+Goodbye!
